@@ -98,14 +98,14 @@ A digital platform project focused on connecting users and services.
 
 | Project | Description | Status |
 |:--|:--|:--:|
-| **GSMManagerPro** | Mobile shop management: sales, inventory, IMEI tracking, repairs and CRM | ![Live](https://img.shields.io/badge/Live-2ea44f?style=flat-square) |
-| **CodiFlux POS** | Point-of-sale application built with Flutter | ![Completed](https://img.shields.io/badge/Completed-555555?style=flat-square) |
+| **GSMManagerPro** | Complete mobile shop business management platform with POS, sales, inventory, IMEI tracking, repairs and CRM | ![Live](https://img.shields.io/badge/Live-2ea44f?style=flat-square) |
+| **Studio Crew** | Wedding studio management and crew hiring platform for photographers, videographers and event teams | [![Live](https://img.shields.io/badge/Live-2ea44f?style=flat-square)](https://play.google.com/store/apps/details?id=com.codiflux.studiocrew) |
+| **CodiFlux POS** | Standalone point-of-sale application built with Flutter | ![Completed](https://img.shields.io/badge/Completed-555555?style=flat-square) |
 
 ### Mobile Apps & Digital Products
 
 | Project | Description | Status |
 |:--|:--|:--:|
-| **Studio Crew** | Wedding industry crew hiring marketplace and studio business management platform | [![Live](https://img.shields.io/badge/Live-2ea44f?style=flat-square)](https://play.google.com/store/apps/details?id=com.codiflux.studiocrew) |
 | **Group Finder** | Discover, search, save, submit and promote community groups and channels | [![Live](https://img.shields.io/badge/Live-2ea44f?style=flat-square)](https://play.google.com/store/apps/details?id=com.codiflux.groupfinder) |
 | **Hidayah** | Faith-focused mobile application | ![Live](https://img.shields.io/badge/Live-2ea44f?style=flat-square) |
 | **QuizFlux** | Quiz and learning application | ![Completed](https://img.shields.io/badge/Completed-555555?style=flat-square) |
