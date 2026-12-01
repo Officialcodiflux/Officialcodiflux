@@ -105,12 +105,13 @@ A digital platform project focused on connecting users and services.
 
 | Project | Description | Status |
 |:--|:--|:--:|
+| **Studio Crew** | Wedding industry crew hiring marketplace and studio business management platform | [![Live](https://img.shields.io/badge/Live-2ea44f?style=flat-square)](https://play.google.com/store/apps/details?id=com.codiflux.studiocrew) |
+| **Group Finder** | Discover, search, save, submit and promote community groups and channels | [![Live](https://img.shields.io/badge/Live-2ea44f?style=flat-square)](https://play.google.com/store/apps/details?id=com.codiflux.groupfinder) |
 | **Hidayah** | Faith-focused mobile application | ![Live](https://img.shields.io/badge/Live-2ea44f?style=flat-square) |
 | **QuizFlux** | Quiz and learning application | ![Completed](https://img.shields.io/badge/Completed-555555?style=flat-square) |
 | **CodiFlux Recipes** | Recipe-focused mobile app | ![Live](https://img.shields.io/badge/Live-2ea44f?style=flat-square) |
 | **PakDirectory** | Pakistan-focused directory application | ![Live](https://img.shields.io/badge/Live-2ea44f?style=flat-square) |
 | **Paper Composer** | Productivity app for creating and managing documents | ![In Development](https://img.shields.io/badge/Under_Development-8957e5?style=flat-square) |
-| **Group Finder** | Discover and join different groups | ![Completed](https://img.shields.io/badge/Completed-555555?style=flat-square) |
 | **PharmaLookup Pakistan** | Pharmacy and medicine search application | ![Completed](https://img.shields.io/badge/Completed-555555?style=flat-square) |
 | **Video Streaming App** | Video streaming mobile application | ![Completed](https://img.shields.io/badge/Completed-555555?style=flat-square) |
 | **Ludo Yaari** | Multiplayer Ludo game built with Unity | ![Completed](https://img.shields.io/badge/Completed-555555?style=flat-square) |
